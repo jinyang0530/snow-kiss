@@ -12,7 +12,7 @@ Your webcam becomes a frosted window. Pinch your fingers in the air to write som
 
 【demo.gif — record a clip with the Record button and put it here】
 
-**Live demo:** 【GitHub Pages URL】
+**Live demo:** https://jinyang0530.github.io/snow-kiss/
 
 ## Gestures
 

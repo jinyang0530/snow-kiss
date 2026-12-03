@@ -9,7 +9,7 @@
 
 【demo.gif：用页面上的「录制」按钮录一段，转成 GIF 放这里】
 
-**在线试玩：** 【GitHub Pages 地址，开通后填】
+**在线试玩：** https://jinyang0530.github.io/snow-kiss/
 
 ---
 
