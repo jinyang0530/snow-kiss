@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>吹雪 Snow Kiss</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&display=swap" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="stage" class="intro">
+    <canvas id="view"></canvas>
+    <canvas id="deco"></canvas>
+    <canvas id="glow"></canvas>
+    <canvas id="fx"></canvas>
+    <video id="video" playsinline muted></video>
+
+    <header id="brand">
+      <p class="eyebrow">A CHRISTMAS KISS · 2026</p>
+      <h1>Snow Kiss</h1>
+      <p class="sub">雪落在镜头上，写下 Ta 的名字，再嘟嘴吹开</p>
+    </header>
+
+    <p id="status"><span id="stMouth">嘟嘴 ·</span><span id="stHand">手 ·</span></p>
+    <ul id="guide">
+      <li><b>🤏</b>捏住拇指和食指 · 写字</li>
+      <li><b>😗</b>嘟嘴或鼓气 2 秒 · 吹开雾</li>
+      <li><b>✋</b>右手张开 · 撒金粉</li>
+      <li><b>✊</b>右手再握拳 · 收成圣诞树</li>
+      <li><b>👋</b>右手左右挥 · 晃树</li>
+      <li><b>🔔</b>左手摇一摇 · 摇风铃</li>
+      <li><b>🤛</b>吹开后左手握拳 · 挂玻璃球</li>
+      <li><b>🎀</b>双手捏住往两边拉 · 拉出红丝带</li>
+    </ul>
+
+    <div id="bottom">
+      <p id="hint"></p>
+      <div class="bar">
+        <button id="btnStart" class="btn" type="button">开始</button>
+        <button id="btnReset" class="btn ghost" type="button">重新落雪</button>
+        <button id="btnTree" class="btn ghost" type="button">圣诞树</button>
+        <button id="btnBlow" class="btn ghost" type="button">吹开</button>
+        <button id="btnRec" class="btn ghost" type="button">录制</button>
+      </div>
+    </div>
+  </div>
+  <script src="./particles.js"></script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
